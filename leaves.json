@@ -1,0 +1,16 @@
+[
+    {
+        "leave_id": 1,
+        "emp_id": "101",
+        "days": 2,
+        "status": "Approved",
+        "applied_at": "2026-04-10 18:23:02.580710"
+    },
+    {
+        "leave_id": 2,
+        "emp_id": "102",
+        "days": 3,
+        "status": "Rejected",
+        "applied_at": "2026-04-10 18:30:10.202982"
+    }
+]

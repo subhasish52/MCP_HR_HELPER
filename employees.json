@@ -1,0 +1,17 @@
+{
+    "101": {
+        "name": "Subhasish",
+        "department": "IT",
+        "leave_balance": 8
+    },
+    "102": {
+        "name": "Rahul",
+        "department": "HR",
+        "leave_balance": 5
+    },
+    "103": {
+        "name": "Ananya",
+        "department": "Finance",
+        "leave_balance": 8
+    }
+}

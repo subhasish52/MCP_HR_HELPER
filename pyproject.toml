@@ -1,0 +1,9 @@
+[project]
+name = "mcptesting"
+version = "0.1.0"
+description = "I am making a HR management tool for easement for the HR"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.27.0",
+]
